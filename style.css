@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffff;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-self: center;
+    height: 100vh;
+}
+
+h1 {
+    color: #061e66;
+    text-align: center;
+    font-size: 32px;
+     margin: 20px;
+    border: 3px  solid black;
+    padding: 20px;
+    background-color: #e37474;
+    border-radius: 100px;
+}
+h2 {
+    color: #ffff;
+    text-align: center;
+    font-size: 24px;
+}
+h3 {
+    color: #000000;
+    text-align: center;
+    font-size: 20px;
+}
+html {
+    Scroll-behavior: smooth;
+}
+.Car1 {
+    
+    background-color: #14758f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    border : 3px  solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+    
+
+.Car2 {
+    background-color: #2769cd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    border : 3px  solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.Car3 {
+    background-color: #3edff4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    border : 3px  solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  background-color: rgb(12, 25, 90);
+  color: white;
+  text-align: center;
+  padding: 5px;
+  border-radius: 0px;
+  border: 3px solid black;
+}

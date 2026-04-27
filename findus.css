@@ -1,0 +1,81 @@
+  *{
+    background-color: #80f1ab;
+  }
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    
+    width: 100%;
+    background-color: rgb(13, 4, 79);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 5px;
+}
+
+h1 {
+    color: #061e66;
+    text-align: center;
+    font-size: 32px;
+    margin: 20px;
+    border: 3px solid black;
+    padding: 20px;
+    background-color: #e68a8a;
+}
+h2 {
+    background-color: #f4f462;
+    color: #000000;
+    text-align: center;
+     margin: 20px;
+    font-size: 24px;
+}
+h5 {
+    background-color: #998ce5;
+    color: #000000;
+    text-align: center;
+     margin: 20px;
+    font-size: 24px;
+}
+html{
+    scroll-behavior: smooth;
+}
+h3 {
+    background-color: #f4f462;
+    color: rgb(13, 4, 79);
+    text-align: center;
+    font-size: 14px;
+}
+h4{
+    background-color: #5e77c2;
+    color: rgb(13, 4, 79);
+    text-align: center;
+    font-size: 14px; 
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.loca {
+    background-color: #5e77c2;
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 120px;
+    margin-bottom: 60px;
+}
+.who {
+    background-color: #f4f462;
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 60px;
+}
